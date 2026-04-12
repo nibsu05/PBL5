@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "1775925511766",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7853,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1045,
+      "organic": 0.9936,
+      "other": 0.0152
+    },
+    "timestamp": "2026-04-11T23:38:31.766033",
+    "timestamp_ms": 1775925511766,
+    "date": "2026-04-11",
+    "time": "23:38:31",
+    "snapshot_url": "/snapshots/snap_1775925511760.jpg"
+  },
+  {
+    "id": "1775925511314",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8594,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2089,
+      "organic": 0.9197,
+      "other": 0.4457
+    },
+    "timestamp": "2026-04-11T23:38:31.314876",
+    "timestamp_ms": 1775925511314,
+    "date": "2026-04-11",
+    "time": "23:38:31",
+    "snapshot_url": "/snapshots/snap_1775925511310.jpg"
+  },
+  {
+    "id": "1775925510987",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.942,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2741,
+      "organic": 0.6469,
+      "other": 0.2511
+    },
+    "timestamp": "2026-04-11T23:38:30.987717",
+    "timestamp_ms": 1775925510987,
+    "date": "2026-04-11",
+    "time": "23:38:30",
+    "snapshot_url": "/snapshots/snap_1775925510981.jpg"
+  },
+  {
+    "id": "1775925509231",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7663,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5133,
+      "organic": 0.3115,
+      "other": 0.2828
+    },
+    "timestamp": "2026-04-11T23:38:29.231801",
+    "timestamp_ms": 1775925509231,
+    "date": "2026-04-11",
+    "time": "23:38:29",
+    "snapshot_url": "/snapshots/snap_1775925509226.jpg"
+  },
+  {
+    "id": "1775925508019",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9429,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9599,
+      "organic": 0.112,
+      "other": 0.2014
+    },
+    "timestamp": "2026-04-11T23:38:28.019431",
+    "timestamp_ms": 1775925508019,
+    "date": "2026-04-11",
+    "time": "23:38:28",
+    "snapshot_url": "/snapshots/snap_1775925508013.jpg"
+  },
+  {
+    "id": "1775925505919",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7731,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0979,
+      "organic": 0.6005,
+      "other": 0.7269
+    },
+    "timestamp": "2026-04-11T23:38:25.919995",
+    "timestamp_ms": 1775925505919,
+    "date": "2026-04-11",
+    "time": "23:38:25",
+    "snapshot_url": "/snapshots/snap_1775925505912.jpg"
+  },
+  {
+    "id": "1775925505591",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8223,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.328,
+      "organic": 0.9297,
+      "other": 0.451
+    },
+    "timestamp": "2026-04-11T23:38:25.591432",
+    "timestamp_ms": 1775925505591,
+    "date": "2026-04-11",
+    "time": "23:38:25",
+    "snapshot_url": "/snapshots/snap_1775925505583.jpg"
+  },
+  {
+    "id": "1775925503351",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.6514,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0182,
+      "organic": 0.3701,
+      "other": 0.9675
+    },
+    "timestamp": "2026-04-11T23:38:23.351436",
+    "timestamp_ms": 1775925503351,
+    "date": "2026-04-11",
+    "time": "23:38:23",
+    "snapshot_url": "/snapshots/snap_1775925503335.jpg"
+  },
+  {
+    "id": "1775925502670",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8988,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.7015,
+      "organic": 0.8265,
+      "other": 0.5797
+    },
+    "timestamp": "2026-04-11T23:38:22.670123",
+    "timestamp_ms": 1775925502670,
+    "date": "2026-04-11",
+    "time": "23:38:22",
+    "snapshot_url": "/snapshots/snap_1775925502662.jpg"
+  },
+  {
+    "id": "1775925493752",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7722,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1974,
+      "organic": 0.9124,
+      "other": 0.8225
+    },
+    "timestamp": "2026-04-11T23:38:13.752560",
+    "timestamp_ms": 1775925493752,
+    "date": "2026-04-11",
+    "time": "23:38:13",
+    "snapshot_url": "/snapshots/snap_1775925493747.jpg"
+  },
+  {
+    "id": "1775925493053",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7419,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9598,
+      "organic": 0.3744,
+      "other": 0.7239
+    },
+    "timestamp": "2026-04-11T23:38:13.053617",
+    "timestamp_ms": 1775925493053,
+    "date": "2026-04-11",
+    "time": "23:38:13",
+    "snapshot_url": "/snapshots/snap_1775925493040.jpg"
+  },
+  {
+    "id": "1775925488099",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8114,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4523,
+      "organic": 0.795,
+      "other": 0.6808
+    },
+    "timestamp": "2026-04-11T23:38:08.099292",
+    "timestamp_ms": 1775925488099,
+    "date": "2026-04-11",
+    "time": "23:38:08",
+    "snapshot_url": "/snapshots/snap_1775925488086.jpg"
+  },
+  {
+    "id": "1775925487749",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9046,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9992,
+      "organic": 0.8197,
+      "other": 0.1245
+    },
+    "timestamp": "2026-04-11T23:38:07.749869",
+    "timestamp_ms": 1775925487749,
+    "date": "2026-04-11",
+    "time": "23:38:07",
+    "snapshot_url": "/snapshots/snap_1775925487743.jpg"
+  },
+  {
+    "id": "1775925486411",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9056,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3594,
+      "organic": 0.8831,
+      "other": 0.097
+    },
+    "timestamp": "2026-04-11T23:38:06.411792",
+    "timestamp_ms": 1775925486411,
+    "date": "2026-04-11",
+    "time": "23:38:06",
+    "snapshot_url": "/snapshots/snap_1775925486399.jpg"
+  },
+  {
+    "id": "1775925482226",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.6952,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8264,
+      "organic": 0.3001,
+      "other": 0.3896
+    },
+    "timestamp": "2026-04-11T23:38:02.226598",
+    "timestamp_ms": 1775925482226,
+    "date": "2026-04-11",
+    "time": "23:38:02",
+    "snapshot_url": "/snapshots/snap_1775925482216.jpg"
+  },
+  {
+    "id": "1775925481873",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6582,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.7566,
+      "organic": 0.1121,
+      "other": 0.1144
+    },
+    "timestamp": "2026-04-11T23:38:01.873684",
+    "timestamp_ms": 1775925481873,
+    "date": "2026-04-11",
+    "time": "23:38:01",
+    "snapshot_url": "/snapshots/snap_1775925481865.jpg"
+  },
+  {
+    "id": "1775925481301",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8324,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3375,
+      "organic": 0.2327,
+      "other": 0.602
+    },
+    "timestamp": "2026-04-11T23:38:01.301911",
+    "timestamp_ms": 1775925481301,
+    "date": "2026-04-11",
+    "time": "23:38:01",
+    "snapshot_url": "/snapshots/snap_1775925481290.jpg"
+  },
+  {
+    "id": "1775925473747",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8874,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5187,
+      "organic": 0.8048,
+      "other": 0.4743
+    },
+    "timestamp": "2026-04-11T23:37:53.747842",
+    "timestamp_ms": 1775925473747,
+    "date": "2026-04-11",
+    "time": "23:37:53",
+    "snapshot_url": "/snapshots/snap_1775925473739.jpg"
+  },
+  {
+    "id": "1775925468551",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6815,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9458,
+      "organic": 0.3392,
+      "other": 0.97
+    },
+    "timestamp": "2026-04-11T23:37:48.551706",
+    "timestamp_ms": 1775925468551,
+    "date": "2026-04-11",
+    "time": "23:37:48",
+    "snapshot_url": "/snapshots/snap_1775925468537.jpg"
+  },
+  {
+    "id": "1775925467616",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7948,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6268,
+      "organic": 0.0296,
+      "other": 0.8709
+    },
+    "timestamp": "2026-04-11T23:37:47.616141",
+    "timestamp_ms": 1775925467616,
+    "date": "2026-04-11",
+    "time": "23:37:47",
+    "snapshot_url": "/snapshots/snap_1775925467608.jpg"
+  },
+  {
+    "id": "1775925466733",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8049,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9258,
+      "organic": 0.3612,
+      "other": 0.87
+    },
+    "timestamp": "2026-04-11T23:37:46.733495",
+    "timestamp_ms": 1775925466733,
+    "date": "2026-04-11",
+    "time": "23:37:46",
+    "snapshot_url": "/snapshots/snap_1775925466727.jpg"
+  },
+  {
+    "id": "1775925466386",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.6515,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2832,
+      "organic": 0.7293,
+      "other": 0.4226
+    },
+    "timestamp": "2026-04-11T23:37:46.386760",
+    "timestamp_ms": 1775925466386,
+    "date": "2026-04-11",
+    "time": "23:37:46",
+    "snapshot_url": "/snapshots/snap_1775925466377.jpg"
+  },
+  {
+    "id": "1775925465146",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8239,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6673,
+      "organic": 0.697,
+      "other": 0.7586
+    },
+    "timestamp": "2026-04-11T23:37:45.146551",
+    "timestamp_ms": 1775925465146,
+    "date": "2026-04-11",
+    "time": "23:37:45",
+    "snapshot_url": "/snapshots/snap_1775925465136.jpg"
+  },
+  {
+    "id": "1775925464672",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7616,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3789,
+      "organic": 0.9545,
+      "other": 0.7062
+    },
+    "timestamp": "2026-04-11T23:37:44.672852",
+    "timestamp_ms": 1775925464672,
+    "date": "2026-04-11",
+    "time": "23:37:44",
+    "snapshot_url": "/snapshots/snap_1775925464667.jpg"
+  },
+  {
+    "id": "1775925464222",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7574,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2257,
+      "organic": 0.7801,
+      "other": 0.4884
+    },
+    "timestamp": "2026-04-11T23:37:44.222473",
+    "timestamp_ms": 1775925464222,
+    "date": "2026-04-11",
+    "time": "23:37:44",
+    "snapshot_url": "/snapshots/snap_1775925464215.jpg"
+  },
+  {
+    "id": "1775925463626",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8331,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3358,
+      "organic": 0.0573,
+      "other": 0.848
+    },
+    "timestamp": "2026-04-11T23:37:43.626558",
+    "timestamp_ms": 1775925463626,
+    "date": "2026-04-11",
+    "time": "23:37:43",
+    "snapshot_url": "/snapshots/snap_1775925463619.jpg"
+  },
+  {
+    "id": "1775925461581",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8986,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9352,
+      "organic": 0.9175,
+      "other": 0.0299
+    },
+    "timestamp": "2026-04-11T23:37:41.581518",
+    "timestamp_ms": 1775925461581,
+    "date": "2026-04-11",
+    "time": "23:37:41",
+    "snapshot_url": "/snapshots/snap_1775925461575.jpg"
+  },
+  {
+    "id": "1775925459989",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7975,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4993,
+      "organic": 0.7589,
+      "other": 0.3868
+    },
+    "timestamp": "2026-04-11T23:37:39.989502",
+    "timestamp_ms": 1775925459989,
+    "date": "2026-04-11",
+    "time": "23:37:39",
+    "snapshot_url": "/snapshots/snap_1775925459976.jpg"
+  },
+  {
+    "id": "1775925458317",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6647,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4419,
+      "organic": 0.5233,
+      "other": 0.2937
+    },
+    "timestamp": "2026-04-11T23:37:38.317410",
+    "timestamp_ms": 1775925458317,
+    "date": "2026-04-11",
+    "time": "23:37:38",
+    "snapshot_url": "/snapshots/snap_1775925458300.jpg"
+  },
+  {
+    "id": "1775925456763",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7708,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.777,
+      "organic": 0.6364,
+      "other": 0.1475
+    },
+    "timestamp": "2026-04-11T23:37:36.763875",
+    "timestamp_ms": 1775925456763,
+    "date": "2026-04-11",
+    "time": "23:37:36",
+    "snapshot_url": "/snapshots/snap_1775925456754.jpg"
+  },
+  {
+    "id": "1775925454876",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7835,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4308,
+      "organic": 0.9874,
+      "other": 0.6595
+    },
+    "timestamp": "2026-04-11T23:37:34.876847",
+    "timestamp_ms": 1775925454876,
+    "date": "2026-04-11",
+    "time": "23:37:34",
+    "snapshot_url": "/snapshots/snap_1775925454871.jpg"
+  },
+  {
+    "id": "1775925453665",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7004,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4012,
+      "organic": 0.0044,
+      "other": 0.586
+    },
+    "timestamp": "2026-04-11T23:37:33.665372",
+    "timestamp_ms": 1775925453665,
+    "date": "2026-04-11",
+    "time": "23:37:33",
+    "snapshot_url": "/snapshots/snap_1775925453657.jpg"
+  },
+  {
+    "id": "1775925443752",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8251,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4601,
+      "organic": 0.9859,
+      "other": 0.3971
+    },
+    "timestamp": "2026-04-11T23:37:23.752339",
+    "timestamp_ms": 1775925443752,
+    "date": "2026-04-11",
+    "time": "23:37:23",
+    "snapshot_url": "/snapshots/snap_1775925443745.jpg"
+  },
+  {
+    "id": "1775925441222",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7076,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5838,
+      "organic": 0.0994,
+      "other": 0.1612
+    },
+    "timestamp": "2026-04-11T23:37:21.222498",
+    "timestamp_ms": 1775925441222,
+    "date": "2026-04-11",
+    "time": "23:37:21",
+    "snapshot_url": "/snapshots/snap_1775925441203.jpg"
+  },
+  {
+    "id": "1775925438101",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9259,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0641,
+      "organic": 0.7004,
+      "other": 0.0132
+    },
+    "timestamp": "2026-04-11T23:37:18.101635",
+    "timestamp_ms": 1775925438101,
+    "date": "2026-04-11",
+    "time": "23:37:18",
+    "snapshot_url": "/snapshots/snap_1775925438091.jpg"
+  },
+  {
+    "id": "1775925435758",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.878,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2149,
+      "organic": 0.1656,
+      "other": 0.7095
+    },
+    "timestamp": "2026-04-11T23:37:15.758548",
+    "timestamp_ms": 1775925435758,
+    "date": "2026-04-11",
+    "time": "23:37:15",
+    "snapshot_url": "/snapshots/snap_1775925435749.jpg"
+  },
+  {
+    "id": "1775925435037",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.769,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.822,
+      "organic": 0.3791,
+      "other": 0.1059
+    },
+    "timestamp": "2026-04-11T23:37:15.037229",
+    "timestamp_ms": 1775925435037,
+    "date": "2026-04-11",
+    "time": "23:37:15",
+    "snapshot_url": "/snapshots/snap_1775925435022.jpg"
+  },
+  {
+    "id": "1775925431718",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7088,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9907,
+      "organic": 0.2261,
+      "other": 0.3389
+    },
+    "timestamp": "2026-04-11T23:37:11.718958",
+    "timestamp_ms": 1775925431718,
+    "date": "2026-04-11",
+    "time": "23:37:11",
+    "snapshot_url": "/snapshots/snap_1775925431710.jpg"
+  },
+  {
+    "id": "1775925429470",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8977,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8641,
+      "organic": 0.2982,
+      "other": 0.1613
+    },
+    "timestamp": "2026-04-11T23:37:09.470574",
+    "timestamp_ms": 1775925429470,
+    "date": "2026-04-11",
+    "time": "23:37:09",
+    "snapshot_url": "/snapshots/snap_1775925429462.jpg"
+  },
+  {
+    "id": "1775925425934",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8289,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6775,
+      "organic": 0.8521,
+      "other": 0.2373
+    },
+    "timestamp": "2026-04-11T23:37:05.934425",
+    "timestamp_ms": 1775925425934,
+    "date": "2026-04-11",
+    "time": "23:37:05",
+    "snapshot_url": "/snapshots/snap_1775925425921.jpg"
+  },
+  {
+    "id": "1775925424458",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8095,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8552,
+      "organic": 0.3452,
+      "other": 0.2969
+    },
+    "timestamp": "2026-04-11T23:37:04.458599",
+    "timestamp_ms": 1775925424458,
+    "date": "2026-04-11",
+    "time": "23:37:04",
+    "snapshot_url": "/snapshots/snap_1775925424449.jpg"
+  },
+  {
+    "id": "1775925423973",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8098,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9852,
+      "organic": 0.3659,
+      "other": 0.0066
+    },
+    "timestamp": "2026-04-11T23:37:03.973575",
+    "timestamp_ms": 1775925423973,
+    "date": "2026-04-11",
+    "time": "23:37:03",
+    "snapshot_url": "/snapshots/snap_1775925423956.jpg"
+  },
+  {
+    "id": "1775925423508",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7273,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2469,
+      "organic": 0.9292,
+      "other": 0.2914
+    },
+    "timestamp": "2026-04-11T23:37:03.508568",
+    "timestamp_ms": 1775925423508,
+    "date": "2026-04-11",
+    "time": "23:37:03",
+    "snapshot_url": "/snapshots/snap_1775925423498.jpg"
+  },
+  {
+    "id": "1775925415291",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9005,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3556,
+      "organic": 0.0137,
+      "other": 0.5878
+    },
+    "timestamp": "2026-04-11T23:36:55.291216",
+    "timestamp_ms": 1775925415291,
+    "date": "2026-04-11",
+    "time": "23:36:55",
+    "snapshot_url": "/snapshots/snap_1775925415284.jpg"
+  },
+  {
+    "id": "1775925413584",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8873,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3636,
+      "organic": 0.8683,
+      "other": 0.0851
+    },
+    "timestamp": "2026-04-11T23:36:53.584185",
+    "timestamp_ms": 1775925413584,
+    "date": "2026-04-11",
+    "time": "23:36:53",
+    "snapshot_url": "/snapshots/snap_1775925413576.jpg"
+  },
+  {
+    "id": "1775925412893",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8704,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9973,
+      "organic": 0.5693,
+      "other": 0.5309
+    },
+    "timestamp": "2026-04-11T23:36:52.893104",
+    "timestamp_ms": 1775925412893,
+    "date": "2026-04-11",
+    "time": "23:36:52",
+    "snapshot_url": "/snapshots/snap_1775925412882.jpg"
+  },
+  {
+    "id": "1775925412219",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7168,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9646,
+      "organic": 0.364,
+      "other": 0.6032
+    },
+    "timestamp": "2026-04-11T23:36:52.219918",
+    "timestamp_ms": 1775925412219,
+    "date": "2026-04-11",
+    "time": "23:36:52",
+    "snapshot_url": "/snapshots/snap_1775925412209.jpg"
+  },
+  {
+    "id": "1775925408191",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9481,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5003,
+      "organic": 0.6593,
+      "other": 0.5035
+    },
+    "timestamp": "2026-04-11T23:36:48.191901",
+    "timestamp_ms": 1775925408191,
+    "date": "2026-04-11",
+    "time": "23:36:48",
+    "snapshot_url": "/snapshots/snap_1775925408183.jpg"
+  },
+  {
+    "id": "1775925403307",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.9201,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5802,
+      "organic": 0.1767,
+      "other": 0.5595
+    },
+    "timestamp": "2026-04-11T23:36:43.307743",
+    "timestamp_ms": 1775925403307,
+    "date": "2026-04-11",
+    "time": "23:36:43",
+    "snapshot_url": "/snapshots/snap_1775925403294.jpg"
+  },
+  {
+    "id": "1775925402813",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8768,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9026,
+      "organic": 0.5782,
+      "other": 0.1983
+    },
+    "timestamp": "2026-04-11T23:36:42.813436",
+    "timestamp_ms": 1775925402813,
+    "date": "2026-04-11",
+    "time": "23:36:42",
+    "snapshot_url": "/snapshots/snap_1775925402799.jpg"
+  },
+  {
+    "id": "1775925399199",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8908,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0105,
+      "organic": 0.342,
+      "other": 0.4359
+    },
+    "timestamp": "2026-04-11T23:36:39.199143",
+    "timestamp_ms": 1775925399199,
+    "date": "2026-04-11",
+    "time": "23:36:39",
+    "snapshot_url": "/snapshots/snap_1775925399190.jpg"
+  },
+  {
+    "id": "1775925397138",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.823,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6581,
+      "organic": 0.6129,
+      "other": 0.6283
+    },
+    "timestamp": "2026-04-11T23:36:37.138762",
+    "timestamp_ms": 1775925397138,
+    "date": "2026-04-11",
+    "time": "23:36:37",
+    "snapshot_url": "/snapshots/snap_1775925397126.jpg"
+  },
+  {
+    "id": "1775925395127",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6554,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5891,
+      "organic": 0.3075,
+      "other": 0.5204
+    },
+    "timestamp": "2026-04-11T23:36:35.127955",
+    "timestamp_ms": 1775925395127,
+    "date": "2026-04-11",
+    "time": "23:36:35",
+    "snapshot_url": "/snapshots/snap_1775925395119.jpg"
+  },
+  {
+    "id": "1775925393573",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7719,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8191,
+      "organic": 0.8394,
+      "other": 0.7905
+    },
+    "timestamp": "2026-04-11T23:36:33.573353",
+    "timestamp_ms": 1775925393573,
+    "date": "2026-04-11",
+    "time": "23:36:33",
+    "snapshot_url": "/snapshots/snap_1775925393565.jpg"
+  },
+  {
+    "id": "1775925391251",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.9464,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.123,
+      "organic": 0.0448,
+      "other": 0.7917
+    },
+    "timestamp": "2026-04-11T23:36:31.251313",
+    "timestamp_ms": 1775925391251,
+    "date": "2026-04-11",
+    "time": "23:36:31",
+    "snapshot_url": "/snapshots/snap_1775925391244.jpg"
+  },
+  {
+    "id": "1775925387728",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.6712,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0841,
+      "organic": 0.2351,
+      "other": 0.5843
+    },
+    "timestamp": "2026-04-11T23:36:27.728845",
+    "timestamp_ms": 1775925387728,
+    "date": "2026-04-11",
+    "time": "23:36:27",
+    "snapshot_url": "/snapshots/snap_1775925387716.jpg"
+  },
+  {
+    "id": "1775925386215",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7735,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.453,
+      "organic": 0.4016,
+      "other": 0.1693
+    },
+    "timestamp": "2026-04-11T23:36:26.215656",
+    "timestamp_ms": 1775925386215,
+    "date": "2026-04-11",
+    "time": "23:36:26",
+    "snapshot_url": "/snapshots/snap_1775925386209.jpg"
+  },
+  {
+    "id": "1775925385565",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7537,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2679,
+      "organic": 0.5623,
+      "other": 0.5587
+    },
+    "timestamp": "2026-04-11T23:36:25.565484",
+    "timestamp_ms": 1775925385565,
+    "date": "2026-04-11",
+    "time": "23:36:25",
+    "snapshot_url": "/snapshots/snap_1775925385557.jpg"
+  },
+  {
+    "id": "1775925379760",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7826,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2987,
+      "organic": 0.3536,
+      "other": 0.4995
+    },
+    "timestamp": "2026-04-11T23:36:19.760798",
+    "timestamp_ms": 1775925379760,
+    "date": "2026-04-11",
+    "time": "23:36:19",
+    "snapshot_url": "/snapshots/snap_1775925379756.jpg"
+  },
+  {
+    "id": "1775925377556",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8562,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3771,
+      "organic": 0.9204,
+      "other": 0.1799
+    },
+    "timestamp": "2026-04-11T23:36:17.556866",
+    "timestamp_ms": 1775925377556,
+    "date": "2026-04-11",
+    "time": "23:36:17",
+    "snapshot_url": "/snapshots/snap_1775925377552.jpg"
+  },
+  {
+    "id": "1775925375705",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.9278,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3625,
+      "organic": 0.857,
+      "other": 0.7978
+    },
+    "timestamp": "2026-04-11T23:36:15.705414",
+    "timestamp_ms": 1775925375705,
+    "date": "2026-04-11",
+    "time": "23:36:15",
+    "snapshot_url": "/snapshots/snap_1775925375701.jpg"
+  },
+  {
+    "id": "1775925374394",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9348,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4288,
+      "organic": 0.0114,
+      "other": 0.0339
+    },
+    "timestamp": "2026-04-11T23:36:14.394317",
+    "timestamp_ms": 1775925374394,
+    "date": "2026-04-11",
+    "time": "23:36:14",
+    "snapshot_url": "/snapshots/snap_1775925374390.jpg"
+  },
+  {
+    "id": "1775925370352",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7524,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6732,
+      "organic": 0.1297,
+      "other": 0.5993
+    },
+    "timestamp": "2026-04-11T23:36:10.352627",
+    "timestamp_ms": 1775925370352,
+    "date": "2026-04-11",
+    "time": "23:36:10",
+    "snapshot_url": "/snapshots/snap_1775925370348.jpg"
+  },
+  {
+    "id": "1775925369916",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8169,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2383,
+      "organic": 0.58,
+      "other": 0.1417
+    },
+    "timestamp": "2026-04-11T23:36:09.916595",
+    "timestamp_ms": 1775925369916,
+    "date": "2026-04-11",
+    "time": "23:36:09",
+    "snapshot_url": "/snapshots/snap_1775925369912.jpg"
+  },
+  {
+    "id": "1775925366863",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8293,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6403,
+      "organic": 0.2451,
+      "other": 0.7643
+    },
+    "timestamp": "2026-04-11T23:36:06.863680",
+    "timestamp_ms": 1775925366863,
+    "date": "2026-04-11",
+    "time": "23:36:06",
+    "snapshot_url": "/snapshots/snap_1775925366859.jpg"
+  },
+  {
+    "id": "1775925366005",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8572,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.7439,
+      "organic": 0.4158,
+      "other": 0.5862
+    },
+    "timestamp": "2026-04-11T23:36:06.005586",
+    "timestamp_ms": 1775925366005,
+    "date": "2026-04-11",
+    "time": "23:36:06",
+    "snapshot_url": "/snapshots/snap_1775925366000.jpg"
+  },
+  {
+    "id": "1775925363161",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.9394,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0619,
+      "organic": 0.3344,
+      "other": 0.5926
+    },
+    "timestamp": "2026-04-11T23:36:03.161963",
+    "timestamp_ms": 1775925363161,
+    "date": "2026-04-11",
+    "time": "23:36:03",
+    "snapshot_url": "/snapshots/snap_1775925363158.jpg"
+  },
+  {
+    "id": "1775925362842",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7831,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1952,
+      "organic": 0.8961,
+      "other": 0.1213
+    },
+    "timestamp": "2026-04-11T23:36:02.842191",
+    "timestamp_ms": 1775925362842,
+    "date": "2026-04-11",
+    "time": "23:36:02",
+    "snapshot_url": "/snapshots/snap_1775925362838.jpg"
+  },
+  {
+    "id": "1775925358925",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8609,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5072,
+      "organic": 0.604,
+      "other": 0.9795
+    },
+    "timestamp": "2026-04-11T23:35:58.925040",
+    "timestamp_ms": 1775925358925,
+    "date": "2026-04-11",
+    "time": "23:35:58",
+    "snapshot_url": "/snapshots/snap_1775925358921.jpg"
+  },
+  {
+    "id": "1775925357618",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9106,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5702,
+      "organic": 0.4749,
+      "other": 0.7948
+    },
+    "timestamp": "2026-04-11T23:35:57.618480",
+    "timestamp_ms": 1775925357618,
+    "date": "2026-04-11",
+    "time": "23:35:57",
+    "snapshot_url": "/snapshots/snap_1775925357615.jpg"
+  },
+  {
+    "id": "1775925356855",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8551,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2416,
+      "organic": 0.85,
+      "other": 0.0537
+    },
+    "timestamp": "2026-04-11T23:35:56.855176",
+    "timestamp_ms": 1775925356855,
+    "date": "2026-04-11",
+    "time": "23:35:56",
+    "snapshot_url": "/snapshots/snap_1775925356851.jpg"
+  },
+  {
+    "id": "1775925352484",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9289,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2426,
+      "organic": 0.0394,
+      "other": 0.0694
+    },
+    "timestamp": "2026-04-11T23:35:52.484296",
+    "timestamp_ms": 1775925352484,
+    "date": "2026-04-11",
+    "time": "23:35:52",
+    "snapshot_url": "/snapshots/snap_1775925352480.jpg"
+  },
+  {
+    "id": "1775925351054",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9272,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8706,
+      "organic": 0.3607,
+      "other": 0.8163
+    },
+    "timestamp": "2026-04-11T23:35:51.054148",
+    "timestamp_ms": 1775925351054,
+    "date": "2026-04-11",
+    "time": "23:35:51",
+    "snapshot_url": "/snapshots/snap_1775925351048.jpg"
+  },
+  {
+    "id": "1775925348878",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8057,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5491,
+      "organic": 0.7192,
+      "other": 0.7368
+    },
+    "timestamp": "2026-04-11T23:35:48.878288",
+    "timestamp_ms": 1775925348878,
+    "date": "2026-04-11",
+    "time": "23:35:48",
+    "snapshot_url": "/snapshots/snap_1775925348865.jpg"
+  },
+  {
+    "id": "1775907624476",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6529,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.7899,
+      "organic": 0.7939,
+      "other": 0.6683
+    },
+    "timestamp": "2026-04-11T18:40:24.476629",
+    "timestamp_ms": 1775907624476,
+    "date": "2026-04-11",
+    "time": "18:40:24",
+    "snapshot_url": "/snapshots/snap_1775907624473.jpg"
+  },
+  {
+    "id": "1775907623929",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.9463,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5291,
+      "organic": 0.8171,
+      "other": 0.228
+    },
+    "timestamp": "2026-04-11T18:40:23.929406",
+    "timestamp_ms": 1775907623929,
+    "date": "2026-04-11",
+    "time": "18:40:23",
+    "snapshot_url": "/snapshots/snap_1775907623926.jpg"
+  },
+  {
+    "id": "1775907619151",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8288,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0924,
+      "organic": 0.9268,
+      "other": 0.5141
+    },
+    "timestamp": "2026-04-11T18:40:19.151879",
+    "timestamp_ms": 1775907619151,
+    "date": "2026-04-11",
+    "time": "18:40:19",
+    "snapshot_url": "/snapshots/snap_1775907619148.jpg"
+  },
+  {
+    "id": "1775907618172",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8023,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1073,
+      "organic": 0.9182,
+      "other": 0.0923
+    },
+    "timestamp": "2026-04-11T18:40:18.172327",
+    "timestamp_ms": 1775907618172,
+    "date": "2026-04-11",
+    "time": "18:40:18",
+    "snapshot_url": "/snapshots/snap_1775907618170.jpg"
+  },
+  {
+    "id": "1775907617413",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6679,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.8159,
+      "organic": 0.1502,
+      "other": 0.889
+    },
+    "timestamp": "2026-04-11T18:40:17.413516",
+    "timestamp_ms": 1775907617413,
+    "date": "2026-04-11",
+    "time": "18:40:17",
+    "snapshot_url": "/snapshots/snap_1775907617411.jpg"
+  },
+  {
+    "id": "1775907616205",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8907,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2299,
+      "organic": 0.5842,
+      "other": 0.8137
+    },
+    "timestamp": "2026-04-11T18:40:16.205695",
+    "timestamp_ms": 1775907616205,
+    "date": "2026-04-11",
+    "time": "18:40:16",
+    "snapshot_url": "/snapshots/snap_1775907616203.jpg"
+  },
+  {
+    "id": "1775907615755",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6924,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0753,
+      "organic": 0.8445,
+      "other": 0.7337
+    },
+    "timestamp": "2026-04-11T18:40:15.755693",
+    "timestamp_ms": 1775907615755,
+    "date": "2026-04-11",
+    "time": "18:40:15",
+    "snapshot_url": "/snapshots/snap_1775907615752.jpg"
+  },
+  {
+    "id": "1775907614446",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7133,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2714,
+      "organic": 0.5301,
+      "other": 0.9065
+    },
+    "timestamp": "2026-04-11T18:40:14.446739",
+    "timestamp_ms": 1775907614446,
+    "date": "2026-04-11",
+    "time": "18:40:14",
+    "snapshot_url": "/snapshots/snap_1775907614443.jpg"
+  },
+  {
+    "id": "1775907613796",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.752,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3062,
+      "organic": 0.7853,
+      "other": 0.8309
+    },
+    "timestamp": "2026-04-11T18:40:13.796364",
+    "timestamp_ms": 1775907613796,
+    "date": "2026-04-11",
+    "time": "18:40:13",
+    "snapshot_url": "/snapshots/snap_1775907613793.jpg"
+  },
+  {
+    "id": "1775907609142",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8686,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4584,
+      "organic": 0.257,
+      "other": 0.2174
+    },
+    "timestamp": "2026-04-11T18:40:09.142729",
+    "timestamp_ms": 1775907609142,
+    "date": "2026-04-11",
+    "time": "18:40:09",
+    "snapshot_url": "/snapshots/snap_1775907609139.jpg"
+  },
+  {
+    "id": "1775907605328",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7615,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.2237,
+      "organic": 0.6868,
+      "other": 0.3767
+    },
+    "timestamp": "2026-04-11T18:40:05.328665",
+    "timestamp_ms": 1775907605328,
+    "date": "2026-04-11",
+    "time": "18:40:05",
+    "snapshot_url": "/snapshots/snap_1775907605325.jpg"
+  },
+  {
+    "id": "1775907604453",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.8135,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3243,
+      "organic": 0.6833,
+      "other": 0.571
+    },
+    "timestamp": "2026-04-11T18:40:04.453464",
+    "timestamp_ms": 1775907604453,
+    "date": "2026-04-11",
+    "time": "18:40:04",
+    "snapshot_url": "/snapshots/snap_1775907604451.jpg"
+  },
+  {
+    "id": "1775907603910",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.6997,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0604,
+      "organic": 0.105,
+      "other": 0.3767
+    },
+    "timestamp": "2026-04-11T18:40:03.910450",
+    "timestamp_ms": 1775907603910,
+    "date": "2026-04-11",
+    "time": "18:40:03",
+    "snapshot_url": "/snapshots/snap_1775907603907.jpg"
+  },
+  {
+    "id": "1775907603052",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7595,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5001,
+      "organic": 0.1929,
+      "other": 0.8818
+    },
+    "timestamp": "2026-04-11T18:40:03.052989",
+    "timestamp_ms": 1775907603052,
+    "date": "2026-04-11",
+    "time": "18:40:03",
+    "snapshot_url": "/snapshots/snap_1775907603050.jpg"
+  },
+  {
+    "id": "1775907597311",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8065,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3792,
+      "organic": 0.9378,
+      "other": 0.0432
+    },
+    "timestamp": "2026-04-11T18:39:57.311431",
+    "timestamp_ms": 1775907597311,
+    "date": "2026-04-11",
+    "time": "18:39:57",
+    "snapshot_url": "/snapshots/snap_1775907597308.jpg"
+  },
+  {
+    "id": "1775907593941",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.7276,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.5584,
+      "organic": 0.0276,
+      "other": 0.916
+    },
+    "timestamp": "2026-04-11T18:39:53.941683",
+    "timestamp_ms": 1775907593941,
+    "date": "2026-04-11",
+    "time": "18:39:53",
+    "snapshot_url": "/snapshots/snap_1775907593939.jpg"
+  },
+  {
+    "id": "1775907593609",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.8083,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.6464,
+      "organic": 0.5842,
+      "other": 0.7823
+    },
+    "timestamp": "2026-04-11T18:39:53.609239",
+    "timestamp_ms": 1775907593609,
+    "date": "2026-04-11",
+    "time": "18:39:53",
+    "snapshot_url": "/snapshots/snap_1775907593607.jpg"
+  },
+  {
+    "id": "1775907591667",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7797,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1592,
+      "organic": 0.5003,
+      "other": 0.842
+    },
+    "timestamp": "2026-04-11T18:39:51.667304",
+    "timestamp_ms": 1775907591667,
+    "date": "2026-04-11",
+    "time": "18:39:51",
+    "snapshot_url": "/snapshots/snap_1775907591663.jpg"
+  },
+  {
+    "id": "1775907586345",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7588,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.1304,
+      "organic": 0.6945,
+      "other": 0.0637
+    },
+    "timestamp": "2026-04-11T18:39:46.345544",
+    "timestamp_ms": 1775907586345,
+    "date": "2026-04-11",
+    "time": "18:39:46",
+    "snapshot_url": "/snapshots/snap_1775907586342.jpg"
+  },
+  {
+    "id": "1775907584295",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.8074,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4361,
+      "organic": 0.4961,
+      "other": 0.6491
+    },
+    "timestamp": "2026-04-11T18:39:44.295645",
+    "timestamp_ms": 1775907584295,
+    "date": "2026-04-11",
+    "time": "18:39:44",
+    "snapshot_url": "/snapshots/snap_1775907584293.jpg"
+  },
+  {
+    "id": "1775907582765",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9368,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.4124,
+      "organic": 0.9125,
+      "other": 0.0185
+    },
+    "timestamp": "2026-04-11T18:39:42.765996",
+    "timestamp_ms": 1775907582765,
+    "date": "2026-04-11",
+    "time": "18:39:42",
+    "snapshot_url": "/snapshots/snap_1775907582763.jpg"
+  },
+  {
+    "id": "1775907581893",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7087,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.7383,
+      "organic": 0.8579,
+      "other": 0.5417
+    },
+    "timestamp": "2026-04-11T18:39:41.893236",
+    "timestamp_ms": 1775907581893,
+    "date": "2026-04-11",
+    "time": "18:39:41",
+    "snapshot_url": "/snapshots/snap_1775907581891.jpg"
+  },
+  {
+    "id": "1775907580585",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.7696,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.0428,
+      "organic": 0.9625,
+      "other": 0.585
+    },
+    "timestamp": "2026-04-11T18:39:40.585547",
+    "timestamp_ms": 1775907580585,
+    "date": "2026-04-11",
+    "time": "18:39:40",
+    "snapshot_url": "/snapshots/snap_1775907580583.jpg"
+  },
+  {
+    "id": "1775907580037",
+    "label": "recyclable",
+    "label_display": "Tái chế ♻️",
+    "confidence": 0.7635,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.3322,
+      "organic": 0.0703,
+      "other": 0.6947
+    },
+    "timestamp": "2026-04-11T18:39:40.037058",
+    "timestamp_ms": 1775907580037,
+    "date": "2026-04-11",
+    "time": "18:39:40",
+    "snapshot_url": "/snapshots/snap_1775907580034.jpg"
+  },
+  {
+    "id": "1775907579384",
+    "label": "other",
+    "label_display": "Rác khác 🗑️",
+    "confidence": 0.6921,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9587,
+      "organic": 0.3601,
+      "other": 0.6332
+    },
+    "timestamp": "2026-04-11T18:39:39.384564",
+    "timestamp_ms": 1775907579384,
+    "date": "2026-04-11",
+    "time": "18:39:39",
+    "snapshot_url": "/snapshots/snap_1775907579381.jpg"
+  },
+  {
+    "id": "1775907573880",
+    "label": "organic",
+    "label_display": "Hữu cơ 🌿",
+    "confidence": 0.9127,
+    "detect_confidence": 1.0,
+    "probabilities": {
+      "recyclable": 0.9522,
+      "organic": 0.2887,
+      "other": 0.7986
+    },
+    "timestamp": "2026-04-11T18:39:33.880742",
+    "timestamp_ms": 1775907573880,
+    "date": "2026-04-11",
+    "time": "18:39:33",
+    "snapshot_url": "/snapshots/snap_1775907573876.jpg"
+  }
+]
